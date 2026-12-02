@@ -1,5 +1,7 @@
 # arancelmx-mcp
 
+[![acovot/arancelmx-mcp MCP server](https://glama.ai/mcp/servers/acovot/arancelmx-mcp/badges/score.svg)](https://glama.ai/mcp/servers/acovot/arancelmx-mcp)
+
 Consulta una fracción de la TIGIE (IGI, IVA, IEPS, regulaciones y NICO) desde tu asistente, con la fecha de la base oficial.
 
 Servidor MCP por stdio con una herramienta, `consultar_fraccion`. Cada respuesta trae la fecha de la base
